@@ -1,0 +1,19 @@
+{
+    "name": "Crop Logbook — AI Kosh Agriculture",
+    "short_name": "Crop Logbook",
+    "description": "Track your crop journey from sowing to harvest. Smart reminders, market prices, weather forecasts, and crop guidance for Indian farmers.",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#080f0a",
+    "theme_color": "#1a5c2e",
+    "orientation": "portrait-primary",
+    "icons": [
+        {
+            "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌾</text></svg>",
+            "sizes": "any",
+            "type": "image/svg+xml"
+        }
+    ],
+    "categories": ["agriculture", "productivity", "utilities"],
+    "lang": "en-IN"
+}
